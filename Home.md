@@ -5,6 +5,8 @@
 Welcome to the API-Gateway wiki!
 
 ***
-This wiki explains the different microservices and the variables available for deployment.
-
+The H2020 API Gateway is not a single solution application. To get a fully functional application you need to start and deploy the dependant microservices. 
+This wiki explains the different microservices, the variables available and different supporting files for deployment.
 ***
+
+
